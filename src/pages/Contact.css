@@ -1,0 +1,105 @@
+.contactPage {
+  min-height: 100vh;
+
+   background:
+    linear-gradient(rgba(10, 20, 60, 0.5), rgba(10, 20, 60, 0.6)), /* lighter */
+    url("../assets/codepg.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.contact-frm {
+  width: 100%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  color: white;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.contact-frm input,
+.contact-frm textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 8px;
+
+  color: white;
+  outline: none;
+}
+
+.contact-frm input::placeholder,
+.contact-frm textarea::placeholder {
+  color: #ccc;
+}
+.contact-frm button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #4F46E5, #00C6FF);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-frm button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+.contact-frm h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.contact-frm p {
+  text-align: center;
+  font-size: 14px;
+  color: #ddd;
+}
+/* Error */
+.contact-frm .error {
+  color: red;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .contact-frm {
+    padding: 20px;
+    max-width: 90%;
+  }
+
+  .contact-frm h2 {
+    font-size: 20px;
+  }
+
+  .contact-frm p {
+    font-size: 13px;
+  }
+
+  .contact-frm input,
+  .contact-frm textarea {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .contact-frm button {
+    padding: 10px;
+    font-size: 14px;
+  }
+}

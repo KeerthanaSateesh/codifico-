@@ -1,0 +1,93 @@
+.site-footer {
+  background: rgba(10, 25, 50, 0.85); /* same tone as header */
+  backdrop-filter: blur(10px);
+
+  color: #fff;
+  padding: 40px 20px 20px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Layout */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Left */
+.footer-left h3 {
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* Links */
+.footer-links p {
+  cursor: pointer;
+  margin-bottom: 8px;
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.footer-links p:hover {
+  color: #4facfe;
+}
+
+/* Right */
+.footer-right p {
+  font-size: 13px;
+  color: #94a3b8;
+}
+.footer-container > div {
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  padding-bottom: 15px;
+}
+
+.footer-container > div:last-child {
+  border-bottom: none;
+}
+/* Mobile */
+/* @media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+} */
+ @media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    gap: 20px; /* 🔥 adds spacing */
+  }
+
+  .footer-left,
+  .footer-links,
+  .footer-right {
+    width: 100%;
+  }
+
+  .footer-links a,
+  .footer-links p {
+    padding: 8px 0; /* 👆 bigger tap area */
+    font-size: 15px;
+  }
+
+  .footer-left h3 {
+    font-size: 18px;
+  }
+
+  .footer-left p {
+    font-size: 13px;
+  }
+}
