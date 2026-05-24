@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./Contact.css";
+import Footer from "../components/Footer";
 import bgImage from"../assets/codepg.jpg";
 
 const Contact = () => {
@@ -58,9 +59,10 @@ const Contact = () => {
 
 
   return (
+    <>
    <div
   className="contactPage"
-  style={{ backgroundImage: `url(${bgImage})` }}
+ 
 >
   <div className="overlay"></div>
 
@@ -122,7 +124,10 @@ const Contact = () => {
       <button type="submit">Send Message</button>
     </form>
   </div>
+ 
 </div>
+ <div><Footer/></div>
+ </>
   )
 };
 

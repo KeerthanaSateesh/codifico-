@@ -12,6 +12,7 @@ const Header = () => {
     const [scrolled, setScrolled] = useState(false);
     const[isPending,startTransition]=useTransition();
     const [menuOpen, setMenuOpen] = useState(false);
+    const [dropdownOpen, setDropdownOpen] = useState(false);
     const location = useLocation();
      const handleClick = () => {
      navigate("/Login");
@@ -39,7 +40,7 @@ const Header = () => {
       <div className="logo">
         <img src={logo} alt="" style={{padding:'0px',width:'200px',height:'100px'}}/>
       </div>
-      <div>
+      {/* <div>
         <div className="search-wrapper">
           <div className="search-box">
             <input
@@ -54,7 +55,7 @@ const Header = () => {
           </div>
         </div>
              
-      </div>
+      </div> */}
       <nav>
   <ul className={`nav-links ${menuOpen ? "open" : ""}`}>
 
@@ -65,13 +66,30 @@ const Header = () => {
       Home
     </li>
 
-    <li
+    {/* <li
       onClick={() => { setMenuOpen(false); navigate("/Services");  }}
       className={location.pathname === "/Services" ? "active" : ""}
     >
       Services
-    </li>
+    </li> */}
+  <li className="dropdown">
+  <span className="dropdown-title" onClick={() => setDropdownOpen(!dropdownOpen)}>Services ▾</span>
 
+  <ul className={`dropdown-menu ${dropdownOpen ? "show" : ""}`}>
+    <li onClick={() => { setMenuOpen(false); navigate("/projects"); }}>
+      Projects
+    </li>
+    <li onClick={() => { setMenuOpen(false); navigate("/collaborations"); }}>
+      Collaborations
+    </li>
+    <li onClick={() => { setMenuOpen(false); navigate("/batches"); }}>
+      Our Batches
+    </li>
+    <li onClick={() => { setMenuOpen(false); navigate("/policies"); }}>
+      Terms & Policies
+    </li>
+  </ul>
+</li>
     <li
       onClick={() => { setMenuOpen(false); navigate("/Apply");  }}
       className={location.pathname === "/Apply" ? "active" : ""}

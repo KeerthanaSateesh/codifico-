@@ -252,13 +252,40 @@
   --light-gray: #f5f5f5;
 }
 
-body {
+/* body {
   margin: 0;
   font-family: Arial, sans-serif;
   background-color: var(--light-gray);
   overflow-x: hidden;
   padding-top: 90px;
   overflow-y: scroll;
+} */
+ body {
+ margin:0;
+  font-family: Arial, sans-serif;
+  overflow-x: hidden;
+  padding-top: 90px;
+  overflow-y: scroll;
+  background-color: #020617;
+  background-image: 
+    linear-gradient(to right, #4f4f4f2e 1px, transparent 1px),
+    linear-gradient(to bottom, #4f4f4f2e 1px, transparent 1px);
+  background-size: 14px 24px;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 800px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+  filter: blur(80px);
+  z-index: -1;
+  pointer-events: none;
 }
 .login-container {
   width: 300px;

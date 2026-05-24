@@ -9,8 +9,8 @@ const Home = () => {
   const navigate = useNavigate();
   return (
     <>
-    <Container className="hero-section">
-      <Row className="align-items-center">
+    <div className="Container hero-section">
+      <Row className="align-items-center hero-main">
 
         {/* LEFT SIDE */}
         <Col md={6} className="hero-text">
@@ -26,12 +26,16 @@ const Home = () => {
             We offer short-term and long-term internships, hands-on training, and consulting to help teams deliver production-quality software faster 🚀
           </p>
           <div className="hero-buttons">
-              <Button variant="warning" className="custom-btn" onClick={()=>{navigate("/Apply")}}>
+              <Button variant="warning" className="custom-expbtn" onClick={()=>{navigate("/Apply")}}>
                 <FaRocket className="btn-icon" />Explore Internships
               </Button>
 
-          <Button variant="outline-dark" className="custom-btn">
-            <FaBriefcase className="btn-icon" />Our Services
+          <Button
+            variant="outline-dark"
+            className="custom-ourbtn"
+            onClick={() => navigate("/services")}
+          >
+          <FaBriefcase className="btn-icon" />Our Services
           </Button>
             </div>
         </Col>
@@ -59,7 +63,7 @@ const Home = () => {
         </Container>
       </Row>
      
-    </Container>
+    </div>
     <Row><Footer/></Row>
     </>
   );
